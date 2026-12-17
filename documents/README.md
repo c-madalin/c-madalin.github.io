@@ -6,8 +6,6 @@ diacritice și fără spații (ex. `pas-2026-2027.pdf`).
 ## Încă lipsesc (paginile au deja linkul, dar fișierul nu există)
 
 - `declaratii-de-interese.pdf` (Resurse)
-- `compartimente.pdf` (Management)
-- `programul-scolar.pdf` (Elevi)
 
 ## Hotărâri CA
 
